@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProShine Hustle - Premium Mobile Detailing</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+    <img src="images/logo.jpg" alt="Proshine Hustle Logo" class="logo-img">
+    <h2>Proshine Hustle Inc.</h2>
+</div>
+
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="#why-choose" class="nav-link">Why Choose Us</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                    <li class="nav-item mobile-contact">
+                        <a href="tel:403-630-0062" class="nav-link mobile-phone">
+                            <i class="fas fa-phone"></i> 403-630-0062
+                        </a>
+                    </li>
+                </ul>
+                <div class="nav-cta desktop-only">
+                    <a href="tel:403-630-0062" class="cta-phone">
+                        <i class="fas fa-phone"></i> 403-630-0062
+                    </a>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+     <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="car-image"></div>
+            <div class="blur-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">We Come to Your Place for a Shine That Hustles!</h1>
+                <p class="hero-subtitle">Premium Mobile Washing & Detailing <br> We come to your place !!</p>
+                
+                <div class="hero-buttons">
+                    <button class="cta-button primary" onclick="scrollToContact()">
+                        <i class="fas fa-calendar-check"></i> Book a Wash
+                    </button>
+                    <a href="tel:403-630-0062" class="cta-button secondary">
+                        <i class="fas fa-phone"></i> Call Now
+                    </a>
+                </div>
+                <div class="hero-features">
+                    <div class="feature-badge">
+                        <i class="fas fa-clock"></i> 7 Days a Week
+                    </div>
+                    <div class="feature-badge">
+                        <i class="fas fa-map-marker-alt"></i> Calgary & Surrondings
+                    </div>
+                    <div class="feature-badge">
+                        <i class="fas fa-shield-alt"></i> Fully Insured
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p class="section-subtitle">Professional mobile washing and detailing services brought directly to you</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-truck-pickup"></i>
+                    </div>
+                    <h3>Truck Wash </h3>
+                    <p>Professional cleaning and detailing for trucks of all sizes</p>
+                    <div class="service-price">From $60</div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Residential Wash</h3>
+                    <p>Keep your home's exterior sparkling clean</p>
+                    <div class="service-price">From $149</div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Car Wash & Detail</h3>
+                    <p>Premium care for your vehicle, inside and out</p>
+                    <div class="service-price">From $99</div>
+                </div>
+                
+                <div class="service-card">  
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Commercial Wash</h3>
+                    <p>Professional cleaning for commercial properties</p>
+                    <div class="service-price">From $199</div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-trailer"></i>
+                    </div>
+                    <h3>Trailer Wash</h3>
+                    <p>Thorough cleaning services for trailers and equipment</p>
+                    <div class="service-price">From $60</div>
+                </div>
+
+                <div class="service-card featured">
+                    <div class="service-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Premium Detail</h3>
+                    <p>Complete interior and exterior premium detailing package</p>
+                    <div class="service-price">From $149</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-choose" class="why-choose">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose ProShine Hustle?</h2>
+                <!-- <p class="section-subtitle">Premium mobile detailing with unmatched convenience and quality</p> -->
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>We Come to Your Location</h3>
+                    <p>No need to travel — we bring the car wash to you</p>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Professional Detailing</h3>
+                    <p>Expert technicians with years of experience</p>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Eco-Friendly Products</h3>
+                    <p>Safe, biodegradable cleaning solutions</p>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Flexible Scheduling</h3>
+                    <p>Book at your convenience, 7 days a week</p>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Fully Insured & Bonded</h3>
+                    <p>Your vehicle and property are protected</p>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>Quality Guaranteed</h3>
+                    <p>100% satisfaction or we'll make it right</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-content">
+                <h3>Ready for a Professional Shine?</h3>
+                <p>Book your mobile detailing service today and experience the ProShine difference</p>
+                <div class="cta-buttons">
+                    <button class="cta-button primary" onclick="scrollToContact()">
+                        <i class="fas fa-envelope"></i> Get Quote
+                    </button>
+                    <a href="tel:403-630-0062" class="cta-button secondary">
+                        <i class="fas fa-phone"></i> Call Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get in Touch</h2>
+                <p class="section-subtitle">Ready to give your vehicle a professional shine? Contact us today!</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Call Us</h3>
+                            <div class="phone-numbers">
+                                <a href="tel:403-630-0062">403-630-0062</a>
+                                <a href="tel:403-763-9221">403-763-9221</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Service Area</h3>
+                            <p>Calgary and surrounding areas</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Business Hours</h3>
+                            <p>Monday - Sunday: 7:00 AM - 9:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="quick-links">
+                        <h3>Quick Links</h3>
+                        <div class="link-buttons">
+                            <a href="#services" class="quick-link">View Services</a>
+                            <a href="#why-choose" class="quick-link">Why Choose Us</a>
+                            <a href="tel:403-630-0062" class="quick-link">Call Now</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Your phone number" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Your email address">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Service Interested In</label>
+                        <select id="service" name="service">
+                            <option value="">Select a service</option>
+                            <option value="car-wash">Car Wash & Detail</option>
+                            <option value="truck-wash">Truck Wash & Detail</option>
+                            <option value="residential">Residential Wash</option>
+                            <option value="commercial">Commercial Wash</option>
+                            <option value="trailer">Trailer Wash</option>
+                            <option value="premium">Premium Detail</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" placeholder="Tell us about your vehicle and service needs" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ProShine Hustle</h3>
+                    <p>Premium mobile washing and detailing services serving Calgary and surrounding areas with excellence and convenience.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#why-choose">Why Choose Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">Car Wash & Detail</a></li>
+                        <li><a href="#services">Truck Wash</a></li>
+                        <li><a href="#services">Residential Wash</a></li>
+                        <li><a href="#services">Commercial Wash</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info-footer">
+                        <p><i class="fas fa-phone"></i> 403-630-0062</p>
+                        <p><i class="fas fa-phone"></i> 403-763-9221</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Calgary, AB</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 ProShine Hustle. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button for Mobile -->
+    <div class="fab-mobile">
+        <a href="tel:403-630-0062" class="fab-button">
+            <i class="fas fa-phone"></i>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
